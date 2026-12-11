@@ -3,20 +3,20 @@
 A static portfolio site built with [Astro](https://astro.build), deployed to
 GitHub Pages on push to `main`.
 
-Live: https://aeiti.github.io/portfolio/
+Live: https://portfolio.aeiti.dev/
 
 ## Develop
 
 ```sh
 npm install
-npm run dev      # http://localhost:4321/portfolio/
+npm run dev      # http://localhost:4321/
 npm run build    # writes ./dist
-npm run preview  # serves the built site at /portfolio/
+npm run preview  # serves the built site at /
 ```
 
 ### Content admin (dev only)
 
-`npm run dev`, then open **http://localhost:4321/portfolio/__admin/**. It edits every project's frontmatter and MDX body,
+`npm run dev`, then open **http://localhost:4321/__admin/**. It edits every project's frontmatter and MDX body,
 uploads images into the project folder, flags content problems (Health tab),
 does find & replace across roles/credits/synopses, and previews the page
 with résumé/homepage badges. Saves rewrite only the keys you changed. The
@@ -50,7 +50,7 @@ src/content/projects/2026-some-show/
 
 Downloadable PDFs go under `public/pdfs/<slug>/`. The PDF path in
 `index.mdx`'s `documents` array is the URL path the deployed site will
-serve them at (the GH Pages `/portfolio` base path is prepended at render
+serve them at (the site base path, `/` on portfolio.aeiti.dev, is prepended at render
 time).
 
 ### Project frontmatter

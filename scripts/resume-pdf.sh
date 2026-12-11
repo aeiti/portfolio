@@ -15,12 +15,12 @@ PREVIEW_PID=$!
 trap 'kill "$PREVIEW_PID" 2>/dev/null || true' EXIT
 
 for _ in $(seq 1 50); do
-  curl -sf "http://localhost:$PORT/portfolio/resume/" >/dev/null && break
+  curl -sf "http://localhost:$PORT/resume/" >/dev/null && break
   sleep 0.2
 done
 
 "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer \
   --virtual-time-budget=5000 \
   --host-resolver-rules="MAP www.googletagmanager.com 127.0.0.1, MAP *.google-analytics.com 127.0.0.1" \
-  --print-to-pdf="$OUT" "http://localhost:$PORT/portfolio/resume/" 2>/dev/null
+  --print-to-pdf="$OUT" "http://localhost:$PORT/resume/" 2>/dev/null
 echo "wrote $OUT"

@@ -5,8 +5,8 @@ import sitemap from '@astrojs/sitemap';
 // so it is absent from `astro build`. See scripts/dev-admin/plugin.mjs.
 import { devAdmin } from './scripts/dev-admin/plugin.mjs';
 
-const SITE = process.env.SITE_URL ?? 'https://aeiti.github.io';
-const BASE = process.env.SITE_BASE ?? '/portfolio';
+const SITE = process.env.SITE_URL ?? 'https://portfolio.aeiti.dev';
+const BASE = process.env.SITE_BASE ?? '/';
 
 export default defineConfig({
   site: SITE,
