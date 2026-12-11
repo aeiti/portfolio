@@ -3,7 +3,7 @@
 //
 // Launch:
 //   npm run dev
-//   open http://localhost:4321/portfolio/__admin/
+//   open http://localhost:4321/__admin/
 //
 // Everything here is `apply: 'serve'`, lives outside src/, and imports `yaml`
 // lazily inside configureServer — so none of it exists in `astro build`

@@ -30,8 +30,8 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          SITE_URL: https://aeiti.github.io
-          SITE_BASE: /portfolio
+          SITE_URL: https://portfolio.aeiti.dev
+          SITE_BASE: /
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
